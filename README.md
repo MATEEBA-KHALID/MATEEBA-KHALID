@@ -75,7 +75,7 @@ I believe great developers don't just write code; they challenge possibilities, 
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="./art/profile.jpg" width="180" alt="Mateeba Khalid's profile portrait">
+<img src="./art/Profile.jpeg" width="180" alt="Mateeba Khalid's profile portrait">
 
 **Mateeba Khalid**
 
