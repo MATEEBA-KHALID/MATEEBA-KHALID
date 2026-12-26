@@ -245,9 +245,6 @@ I believe great developers don't just write code; they challenge possibilities, 
   <img src="https://img.shields.io/badge/LINKEDIN-Let's%20Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=211728" alt="Connect on LinkedIn">
 </a>
 
-<a href="https://www.instagram.com/hers_gram05/">
-  <img src="https://img.shields.io/badge/INSTAGRAM-My%20Little%20Corner-FF69B4?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=211728" alt="Instagram">
-</a>
 
 <a href="mailto:mateebakhalid623@gmail.com">
   <img src="https://img.shields.io/badge/EMAIL-Say%20Hello-F8BBD0?style=for-the-badge&logo=gmail&logoColor=211728&labelColor=FFFFFF" alt="Email">
