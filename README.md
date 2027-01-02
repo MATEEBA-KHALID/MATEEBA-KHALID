@@ -198,25 +198,6 @@ I believe great developers don't just write code; they challenge possibilities, 
 
 <br><br>
 
-### ♡ CONSISTENCY OVER PERFECTION ♡
-
-<img src="https://streak-stats.demolab.com?user=MATEEBA-KHALID&theme=transparent&hide_border=true&background=211728&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=F8BBD0&currStreakNum=FF69B4&sideNums=EF93C4&dates=E6CDE0&stroke=70415F" width="85%" alt="GitHub contribution streak">
-
-<br><br>
-
-### ✧ EVERY CONTRIBUTION TELLS A STORY ✧
-
-
-<br>
-
-<img src="https://img.shields.io/badge/KEEP%20SHOWING%20UP-ONE%20COMMIT%20AT%20A%20TIME-FF69B4?style=for-the-badge&labelColor=211728" alt="One commit at a time">
-
-</div>
-
----
-
-<div align="center">
-
 ## ✧ A LITTLE TRAIL OF PIXELS ✧
 
 *Every square represents another step in the journey.*
